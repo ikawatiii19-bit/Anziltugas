@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Anzil Khoirurrizqiya I’tadi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1>Anzil Khoirurrizqiya I’tadi</h1>
+        <p>Mahasiswi Matematika | Pembaca Buku Non-Romance</p>
+    </header>
+
+    <section class="about">
+        <h2>Tentang Saya</h2>
+        <p>
+            Halo! Saya Anzil, mahasiswi Matematika yang suka membaca berbagai buku 
+            non-romance seperti sejarah, biografi, inspirasi, metropolitan, dan kisah keluarga.
+            Saya suka hal-hal yang rapi dan elegan—termasuk desain website ini.
+        </p>
+    </section>
+
+    <section class="info">
+        <h2>Informasi Diri</h2>
+        <ul>
+            <li><strong>Nama:</strong> Anzil Khoirurrizqiya I’tadi</li>
+            <li><strong>NIM:</strong> 240601110051</li>
+            <li><strong>TTL:</strong> Pasuruan, 27 April 2003</li>
+            <li><strong>Email:</strong> anzilkhi27@gmail.com</li>
+            <li><strong>Instagram:</strong> <a href="https://instagram.com/kh_zil" target="_blank">@kh_zil</a></li>
+        </ul>
+    </section>
+
+    <section class="contact">
+        <h2>Kontak</h2>
+        <p>Kalau ingin bertanya atau sekadar ngobrol, bisa DM Instagram atau email ya.</p>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Anzil Khoirurrizqiya I’tadi</p>
+    </footer>
+</body>
+</html>
